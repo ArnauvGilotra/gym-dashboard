@@ -4,25 +4,25 @@
     "days_tracking": 252,
     "first_date": "2026-03-22",
     "last_date": "2026-11-28",
-    "total_sets": 1059,
-    "total_volume": 771630,
+    "total_sets": 1062,
+    "total_volume": 775470,
     "unique_exercises": 40,
     "streak_weeks": 17,
     "longest_streak": 17,
     "last_7_days": 3,
     "sessions_per_week": 2.4,
-    "generated_at": "2026-11-29T00:46:28.716023",
-    "strength_gain_this_week": 30.0,
-    "total_strength": 3742.1
+    "generated_at": "2026-11-29T03:00:12.750683",
+    "strength_gain_this_week": 40.0,
+    "total_strength": 3752.1
   },
   "story": {
     "journey_start": "2026-03-22",
     "journey_days": 253,
     "latest_date": "2026-11-28",
     "total_sessions": 86,
-    "total_sets": 1059,
-    "total_lbreps": 771630,
-    "total_kgreps": 350006,
+    "total_sets": 1062,
+    "total_lbreps": 775470,
+    "total_kgreps": 351748,
     "cut_start": "2026-05-18",
     "cut_day": 195,
     "cut_duration": 180,
@@ -133,9 +133,9 @@
   },
   "comparisons": {
     "this_week": {
-      "volume": 30965,
+      "volume": 34805,
       "sessions": 3,
-      "sets": 24
+      "sets": 27
     },
     "last_week": {
       "volume": 12340,
@@ -143,18 +143,18 @@
       "sets": 15
     },
     "this_month": {
-      "volume": 64715,
+      "volume": 68555,
       "sessions": 8,
-      "sets": 62
+      "sets": 65
     },
     "last_month": {
       "volume": 97024,
       "sessions": 7,
       "sets": 86
     },
-    "volume_wow_pct": 150.9,
+    "volume_wow_pct": 182.1,
     "sessions_wow_delta": 2,
-    "volume_mom_pct": -33.3
+    "volume_mom_pct": -29.3
   },
   "insights": [
     {
@@ -200,10 +200,20 @@
     {
       "type": "volume_up",
       "severity": "good",
-      "text": "Weekly volume up 150.9% vs last week"
+      "text": "Weekly volume up 182.1% vs last week"
     }
   ],
   "recent_prs": [
+    {
+      "exercise": "Chest Press Machine",
+      "date": "2026-11-28",
+      "weight": 120.0,
+      "reps": 11,
+      "estimated_1rm": 164.0,
+      "previous_1rm": 154.0,
+      "gain": 10.0,
+      "category": "chest"
+    },
     {
       "exercise": "Cable Lateral Raise",
       "date": "2026-11-26",
@@ -242,16 +252,6 @@
       "estimated_1rm": 233.3,
       "previous_1rm": 224.0,
       "gain": 9.3,
-      "category": "back"
-    },
-    {
-      "exercise": "Single Arm Dumbbell Row",
-      "date": "2026-11-20",
-      "weight": 45.0,
-      "reps": 12,
-      "estimated_1rm": 63.0,
-      "previous_1rm": 60.0,
-      "gain": 3.0,
       "category": "back"
     }
   ],
@@ -1042,7 +1042,8 @@
     {
       "date": "2026-11-28",
       "muscles": [
-        "cardio"
+        "cardio",
+        "chest"
       ],
       "focus": "Chest + Cardio",
       "location": "gym"
@@ -1183,16 +1184,16 @@
     },
     {
       "category": "chest",
-      "current_strength": 135.1,
+      "current_strength": 138.4,
       "strength_30d_ago": 128.4,
-      "pct_change_30d": 5.2,
+      "pct_change_30d": 7.8,
       "top_exercise": "Chest Press Machine",
-      "top_1rm": 154.0,
-      "top_max_weight": 110.0,
+      "top_1rm": 164.0,
+      "top_max_weight": 120.0,
       "top_best_set": {
-        "weight": 110.0,
-        "reps": 12,
-        "date": "2026-11-20"
+        "weight": 120.0,
+        "reps": 11,
+        "date": "2026-11-28"
       },
       "exercise_count": 5,
       "trend": [
@@ -1242,10 +1243,10 @@
         },
         {
           "week": "2026-11-23",
-          "strength": 135.3
+          "strength": 138.7
         }
       ],
-      "last_trained": "2026-11-20"
+      "last_trained": "2026-11-28"
     },
     {
       "category": "shoulders",
@@ -1872,13 +1873,13 @@
       "exercises": [
         {
           "name": "Chest Press Machine",
-          "total_sessions": 11,
-          "current_1rm": 154.0,
-          "current_max_weight": 110.0,
-          "all_time_1rm": 154.0,
+          "total_sessions": 12,
+          "current_1rm": 164.0,
+          "current_max_weight": 120.0,
+          "all_time_1rm": 164.0,
           "trend": "pr",
-          "days_since": 9,
-          "progress_pct": 83.3,
+          "days_since": 1,
+          "progress_pct": 95.2,
           "equipment": "machine"
         },
         {
@@ -9157,17 +9158,67 @@
           "total_volume": 3600,
           "total_reps": 36,
           "num_sets": 3
+        },
+        {
+          "date": "2026-11-28",
+          "location": "gym",
+          "sets": [
+            {
+              "set_number": 1,
+              "weight": 100.0,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 2,
+              "weight": 110.0,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 3,
+              "weight": 120.0,
+              "reps": 11,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            }
+          ],
+          "max_weight": 120.0,
+          "estimated_1rm": 164.0,
+          "total_volume": 3840,
+          "total_reps": 35,
+          "num_sets": 3
         }
       ],
-      "total_sessions": 11,
-      "current_max_weight": 110.0,
-      "current_1rm": 154.0,
-      "all_time_max_weight": 110.0,
-      "all_time_1rm": 154.0,
-      "progress_pct": 83.3,
+      "total_sessions": 12,
+      "current_max_weight": 120.0,
+      "current_1rm": 164.0,
+      "all_time_max_weight": 120.0,
+      "all_time_1rm": 164.0,
+      "progress_pct": 95.2,
       "trend": "pr",
-      "days_since": 9,
-      "last_session": "2026-11-20",
+      "days_since": 1,
+      "last_session": "2026-11-28",
       "category": "chest",
       "equipment": "machine"
     },
