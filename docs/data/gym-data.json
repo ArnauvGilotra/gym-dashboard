@@ -11,20 +11,20 @@
     "longest_streak": 18,
     "last_7_days": 4,
     "sessions_per_week": 2.4,
-    "generated_at": "2026-12-02T21:29:05.934263",
-    "strength_gain_this_week": 10.1,
+    "generated_at": "2026-12-03T01:00:22.008683",
+    "strength_gain_this_week": 23.4,
     "total_strength": 3755.5
   },
   "story": {
     "journey_start": "2026-03-22",
-    "journey_days": 256,
+    "journey_days": 257,
     "latest_date": "2026-12-02",
     "total_sessions": 88,
     "total_sets": 1078,
     "total_lbreps": 792328,
     "total_kgreps": 359394,
     "cut_start": "2026-05-18",
-    "cut_day": 198,
+    "cut_day": 199,
     "cut_duration": 180,
     "cut_days_remaining": 0,
     "cut_pct": 100,
@@ -160,16 +160,16 @@
     {
       "type": "neglected",
       "severity": "high",
-      "text": "Core hasn't been trained in 22 days",
+      "text": "Core hasn't been trained in 23 days",
       "category": "core",
-      "days": 22
+      "days": 23
     },
     {
       "type": "neglected",
       "severity": "high",
-      "text": "Forearms hasn't been trained in 106 days",
+      "text": "Forearms hasn't been trained in 107 days",
       "category": "forearms",
-      "days": 106
+      "days": 107
     },
     {
       "type": "stalled",
@@ -1203,8 +1203,8 @@
     {
       "category": "shoulders",
       "current_strength": 132.9,
-      "strength_30d_ago": 103.8,
-      "pct_change_30d": 28.0,
+      "strength_30d_ago": 104.6,
+      "pct_change_30d": 27.1,
       "top_exercise": "Technogym Shoulder Press",
       "top_1rm": 156.0,
       "top_max_weight": 120.0,
@@ -1658,7 +1658,7 @@
           "current_max_weight": 120.0,
           "all_time_1rm": 156.0,
           "trend": "progressing",
-          "days_since": 0,
+          "days_since": 1,
           "progress_pct": 11.4,
           "equipment": "machine"
         },
@@ -1669,7 +1669,7 @@
           "current_max_weight": 115.0,
           "all_time_1rm": 154.0,
           "trend": "progressing",
-          "days_since": 6,
+          "days_since": 7,
           "progress_pct": 78.0,
           "equipment": "machine"
         },
@@ -1680,7 +1680,7 @@
           "current_max_weight": 12.5,
           "all_time_1rm": 16.7,
           "trend": "pr",
-          "days_since": 6,
+          "days_since": 7,
           "progress_pct": 25.6,
           "equipment": "cable"
         },
@@ -1691,7 +1691,7 @@
           "current_max_weight": 70.0,
           "all_time_1rm": 93.3,
           "trend": "progressing",
-          "days_since": 29,
+          "days_since": 30,
           "progress_pct": 2.5,
           "equipment": "machine"
         },
@@ -1702,7 +1702,7 @@
           "current_max_weight": 42.5,
           "all_time_1rm": 55.0,
           "trend": "progressing",
-          "days_since": 56,
+          "days_since": 57,
           "progress_pct": 69.2,
           "equipment": null
         },
@@ -1713,7 +1713,7 @@
           "current_max_weight": 22.5,
           "all_time_1rm": 33.3,
           "trend": "regressing",
-          "days_since": 64,
+          "days_since": 65,
           "progress_pct": 279.5,
           "equipment": "dumbbell"
         },
@@ -1724,7 +1724,7 @@
           "current_max_weight": 47.5,
           "all_time_1rm": 66.5,
           "trend": "pr",
-          "days_since": 80,
+          "days_since": 81,
           "progress_pct": 61.4,
           "equipment": null
         },
@@ -1735,7 +1735,7 @@
           "current_max_weight": 20.0,
           "all_time_1rm": 26.0,
           "trend": "pr",
-          "days_since": 176,
+          "days_since": 177,
           "progress_pct": 19.8,
           "equipment": "dumbbell"
         },
@@ -1746,7 +1746,7 @@
           "current_max_weight": 35.0,
           "all_time_1rm": 51.3,
           "trend": "new",
-          "days_since": 202,
+          "days_since": 203,
           "progress_pct": 0.0,
           "equipment": "dumbbell"
         }
@@ -1763,7 +1763,7 @@
           "current_max_weight": 170.0,
           "all_time_1rm": 233.3,
           "trend": "progressing",
-          "days_since": 2,
+          "days_since": 3,
           "progress_pct": 62.7,
           "equipment": "cable"
         },
@@ -1774,7 +1774,7 @@
           "current_max_weight": 50.0,
           "all_time_1rm": 66.7,
           "trend": "pr",
-          "days_since": 2,
+          "days_since": 3,
           "progress_pct": 138.2,
           "equipment": "dumbbell"
         },
@@ -1785,7 +1785,7 @@
           "current_max_weight": 140.0,
           "all_time_1rm": 196.0,
           "trend": "progressing",
-          "days_since": 67,
+          "days_since": 68,
           "progress_pct": 5.0,
           "equipment": "cable"
         },
@@ -1796,7 +1796,7 @@
           "current_max_weight": 140.0,
           "all_time_1rm": 186.7,
           "trend": "pr",
-          "days_since": 102,
+          "days_since": 103,
           "progress_pct": 157.2,
           "equipment": "machine"
         },
@@ -1807,7 +1807,7 @@
           "current_max_weight": 90.0,
           "all_time_1rm": 126.0,
           "trend": "new",
-          "days_since": 174,
+          "days_since": 175,
           "progress_pct": 0.0,
           "equipment": "machine"
         },
@@ -1818,7 +1818,7 @@
           "current_max_weight": 120.0,
           "all_time_1rm": 152.0,
           "trend": "new",
-          "days_since": 181,
+          "days_since": 182,
           "progress_pct": 0.0,
           "equipment": "cable"
         }
@@ -1835,7 +1835,7 @@
           "current_max_weight": 57.5,
           "all_time_1rm": 77.0,
           "trend": "pr",
-          "days_since": 2,
+          "days_since": 3,
           "progress_pct": 29.4,
           "equipment": "cable"
         },
@@ -1846,7 +1846,7 @@
           "current_max_weight": 30.0,
           "all_time_1rm": 42.0,
           "trend": "plateau",
-          "days_since": 78,
+          "days_since": 79,
           "progress_pct": 9.0,
           "equipment": "cable"
         },
@@ -1857,7 +1857,7 @@
           "current_max_weight": 37.5,
           "all_time_1rm": 55.0,
           "trend": "regressing",
-          "days_since": 78,
+          "days_since": 79,
           "progress_pct": 16.4,
           "equipment": "cable"
         },
@@ -1868,7 +1868,7 @@
           "current_max_weight": 22.5,
           "all_time_1rm": 29.3,
           "trend": "progressing",
-          "days_since": 82,
+          "days_since": 83,
           "progress_pct": 40.0,
           "equipment": "EZ bar"
         },
@@ -1879,7 +1879,7 @@
           "current_max_weight": 27.5,
           "all_time_1rm": 40.3,
           "trend": "new",
-          "days_since": 255,
+          "days_since": 256,
           "progress_pct": 0.0,
           "equipment": "cable"
         }
@@ -1896,7 +1896,7 @@
           "current_max_weight": 115.0,
           "all_time_1rm": 164.0,
           "trend": "plateau",
-          "days_since": 0,
+          "days_since": 1,
           "progress_pct": 75.0,
           "equipment": "machine"
         },
@@ -1907,7 +1907,7 @@
           "current_max_weight": 45.0,
           "all_time_1rm": 61.5,
           "trend": "progressing",
-          "days_since": 12,
+          "days_since": 13,
           "progress_pct": 125.3,
           "equipment": "dumbbell"
         },
@@ -1918,7 +1918,7 @@
           "current_max_weight": 115.0,
           "all_time_1rm": 154.0,
           "trend": "stalled",
-          "days_since": 22,
+          "days_since": 23,
           "progress_pct": 187.6,
           "equipment": "machine"
         },
@@ -1929,7 +1929,7 @@
           "current_max_weight": 20.0,
           "all_time_1rm": 26.7,
           "trend": "pr",
-          "days_since": 64,
+          "days_since": 65,
           "progress_pct": 21.4,
           "equipment": "cable"
         },
@@ -1940,7 +1940,7 @@
           "current_max_weight": 75.0,
           "all_time_1rm": 98.0,
           "trend": "pr",
-          "days_since": 229,
+          "days_since": 230,
           "progress_pct": 27.3,
           "equipment": "cable"
         }
@@ -1957,7 +1957,7 @@
           "current_max_weight": 180.0,
           "all_time_1rm": 270.0,
           "trend": "stalled",
-          "days_since": 8,
+          "days_since": 9,
           "progress_pct": 200.0,
           "equipment": "machine"
         },
@@ -1968,7 +1968,7 @@
           "current_max_weight": 105.0,
           "all_time_1rm": 150.0,
           "trend": "regressing",
-          "days_since": 8,
+          "days_since": 9,
           "progress_pct": 42.9,
           "equipment": "machine"
         },
@@ -1979,7 +1979,7 @@
           "current_max_weight": 125.0,
           "all_time_1rm": 168.0,
           "trend": "pr",
-          "days_since": 8,
+          "days_since": 9,
           "progress_pct": 118.2,
           "equipment": "machine"
         },
@@ -1990,7 +1990,7 @@
           "current_max_weight": 240.0,
           "all_time_1rm": 336.0,
           "trend": "pr",
-          "days_since": 8,
+          "days_since": 9,
           "progress_pct": 100.0,
           "equipment": "machine"
         }
@@ -2007,7 +2007,7 @@
           "current_max_weight": 35.0,
           "all_time_1rm": 46.7,
           "trend": "progressing",
-          "days_since": 6,
+          "days_since": 7,
           "progress_pct": 100.4,
           "equipment": "dumbbell"
         },
@@ -2018,7 +2018,7 @@
           "current_max_weight": 55.0,
           "all_time_1rm": 77.0,
           "trend": "plateau",
-          "days_since": 78,
+          "days_since": 79,
           "progress_pct": 41.1,
           "equipment": "dumbbell"
         },
@@ -2029,7 +2029,7 @@
           "current_max_weight": 45.0,
           "all_time_1rm": 60.0,
           "trend": "progressing",
-          "days_since": 113,
+          "days_since": 114,
           "progress_pct": 28.5,
           "equipment": "machine"
         },
@@ -2040,7 +2040,7 @@
           "current_max_weight": 30.0,
           "all_time_1rm": 39.0,
           "trend": "pr",
-          "days_since": 141,
+          "days_since": 142,
           "progress_pct": 46.1,
           "equipment": "dumbbell"
         }
@@ -2057,7 +2057,7 @@
           "current_max_weight": 0,
           "all_time_1rm": 0,
           "trend": "new",
-          "days_since": 22,
+          "days_since": 23,
           "progress_pct": 0,
           "equipment": "bodyweight"
         },
@@ -2068,7 +2068,7 @@
           "current_max_weight": 65.0,
           "all_time_1rm": 88.7,
           "trend": "plateau",
-          "days_since": 78,
+          "days_since": 79,
           "progress_pct": -2.3,
           "equipment": "machine"
         },
@@ -2079,7 +2079,7 @@
           "current_max_weight": 50.0,
           "all_time_1rm": 80.0,
           "trend": "regressing",
-          "days_since": 100,
+          "days_since": 101,
           "progress_pct": -8.4,
           "equipment": "machine"
         }
@@ -2096,7 +2096,7 @@
           "current_max_weight": 0,
           "all_time_1rm": 0,
           "trend": "new",
-          "days_since": 4,
+          "days_since": 5,
           "progress_pct": 0,
           "equipment": "machine"
         },
@@ -2107,7 +2107,7 @@
           "current_max_weight": 0,
           "all_time_1rm": 0,
           "trend": "new",
-          "days_since": 44,
+          "days_since": 45,
           "progress_pct": 0,
           "equipment": "machine"
         }
@@ -2124,7 +2124,7 @@
           "current_max_weight": 100.0,
           "all_time_1rm": 143.0,
           "trend": "progressing",
-          "days_since": 82,
+          "days_since": 83,
           "progress_pct": 40.0,
           "equipment": null
         }
@@ -2141,7 +2141,7 @@
           "current_max_weight": 12.5,
           "all_time_1rm": 17.9,
           "trend": "new",
-          "days_since": 106,
+          "days_since": 107,
           "progress_pct": 0.0,
           "equipment": "dumbbell"
         }
@@ -2223,7 +2223,7 @@
       "all_time_1rm": 40.3,
       "progress_pct": 0.0,
       "trend": "new",
-      "days_since": 255,
+      "days_since": 256,
       "last_session": "2026-03-22",
       "category": "triceps",
       "equipment": "cable"
@@ -3618,7 +3618,7 @@
       "all_time_1rm": 233.3,
       "progress_pct": 62.7,
       "trend": "progressing",
-      "days_since": 2,
+      "days_since": 3,
       "last_session": "2026-11-30",
       "category": "back",
       "equipment": "cable"
@@ -3807,7 +3807,7 @@
       "all_time_1rm": 42.0,
       "progress_pct": 9.0,
       "trend": "plateau",
-      "days_since": 78,
+      "days_since": 79,
       "last_session": "2026-09-15",
       "category": "triceps",
       "equipment": "cable"
@@ -4624,7 +4624,7 @@
       "all_time_1rm": 186.7,
       "progress_pct": 157.2,
       "trend": "pr",
-      "days_since": 102,
+      "days_since": 103,
       "last_session": "2026-08-22",
       "category": "back",
       "equipment": "machine"
@@ -5176,7 +5176,7 @@
       "all_time_1rm": 66.7,
       "progress_pct": 138.2,
       "trend": "pr",
-      "days_since": 2,
+      "days_since": 3,
       "last_session": "2026-11-30",
       "category": "back",
       "equipment": "dumbbell"
@@ -5928,7 +5928,7 @@
       "all_time_1rm": 270.0,
       "progress_pct": 200.0,
       "trend": "stalled",
-      "days_since": 8,
+      "days_since": 9,
       "last_session": "2026-11-24",
       "category": "legs",
       "equipment": "machine"
@@ -6769,7 +6769,7 @@
       "all_time_1rm": 150.0,
       "progress_pct": 42.9,
       "trend": "regressing",
-      "days_since": 8,
+      "days_since": 9,
       "last_session": "2026-11-24",
       "category": "legs",
       "equipment": "machine"
@@ -7597,7 +7597,7 @@
       "all_time_1rm": 168.0,
       "progress_pct": 118.2,
       "trend": "pr",
-      "days_since": 8,
+      "days_since": 9,
       "last_session": "2026-11-24",
       "category": "legs",
       "equipment": "machine"
@@ -8451,7 +8451,7 @@
       "all_time_1rm": 336.0,
       "progress_pct": 100.0,
       "trend": "pr",
-      "days_since": 8,
+      "days_since": 9,
       "last_session": "2026-11-24",
       "category": "legs",
       "equipment": "machine"
@@ -8642,7 +8642,7 @@
       "all_time_1rm": 98.0,
       "progress_pct": 27.3,
       "trend": "pr",
-      "days_since": 229,
+      "days_since": 230,
       "last_session": "2026-04-17",
       "category": "chest",
       "equipment": "cable"
@@ -9398,7 +9398,7 @@
       "all_time_1rm": 164.0,
       "progress_pct": 75.0,
       "trend": "plateau",
-      "days_since": 0,
+      "days_since": 1,
       "last_session": "2026-12-02",
       "category": "chest",
       "equipment": "machine"
@@ -10443,7 +10443,7 @@
       "all_time_1rm": 61.5,
       "progress_pct": 125.3,
       "trend": "progressing",
-      "days_since": 12,
+      "days_since": 13,
       "last_session": "2026-11-20",
       "category": "chest",
       "equipment": "dumbbell"
@@ -11586,7 +11586,7 @@
       "all_time_1rm": 33.3,
       "progress_pct": 279.5,
       "trend": "regressing",
-      "days_since": 64,
+      "days_since": 65,
       "last_session": "2026-09-29",
       "category": "shoulders",
       "equipment": "dumbbell"
@@ -12465,7 +12465,7 @@
       "all_time_1rm": 0,
       "progress_pct": 0,
       "trend": "new",
-      "days_since": 44,
+      "days_since": 45,
       "last_session": "2026-10-19",
       "category": "cardio",
       "equipment": "machine"
@@ -13021,7 +13021,7 @@
       "all_time_1rm": 39.0,
       "progress_pct": 46.1,
       "trend": "pr",
-      "days_since": 141,
+      "days_since": 142,
       "last_session": "2026-07-14",
       "category": "biceps",
       "equipment": "dumbbell"
@@ -13688,7 +13688,7 @@
       "all_time_1rm": 77.0,
       "progress_pct": 41.1,
       "trend": "plateau",
-      "days_since": 78,
+      "days_since": 79,
       "last_session": "2026-09-15",
       "category": "biceps",
       "equipment": "dumbbell"
@@ -14681,7 +14681,7 @@
       "all_time_1rm": 55.0,
       "progress_pct": 16.4,
       "trend": "regressing",
-      "days_since": 78,
+      "days_since": 79,
       "last_session": "2026-09-15",
       "category": "triceps",
       "equipment": "cable"
@@ -15561,7 +15561,7 @@
       "all_time_1rm": 46.7,
       "progress_pct": 100.4,
       "trend": "progressing",
-      "days_since": 6,
+      "days_since": 7,
       "last_session": "2026-11-26",
       "category": "biceps",
       "equipment": "dumbbell"
@@ -16089,7 +16089,7 @@
       "all_time_1rm": 66.5,
       "progress_pct": 61.4,
       "trend": "pr",
-      "days_since": 80,
+      "days_since": 81,
       "last_session": "2026-09-13",
       "category": "shoulders",
       "equipment": null
@@ -17123,7 +17123,7 @@
       "all_time_1rm": 55.0,
       "progress_pct": 69.2,
       "trend": "progressing",
-      "days_since": 56,
+      "days_since": 57,
       "last_session": "2026-10-07",
       "category": "shoulders",
       "equipment": null
@@ -17438,7 +17438,7 @@
       "all_time_1rm": 154.0,
       "progress_pct": 187.6,
       "trend": "stalled",
-      "days_since": 22,
+      "days_since": 23,
       "last_session": "2026-11-10",
       "category": "chest",
       "equipment": "machine"
@@ -18216,7 +18216,7 @@
       "all_time_1rm": 154.0,
       "progress_pct": 78.0,
       "trend": "progressing",
-      "days_since": 6,
+      "days_since": 7,
       "last_session": "2026-11-26",
       "category": "shoulders",
       "equipment": "machine"
@@ -18618,7 +18618,7 @@
       "all_time_1rm": 29.3,
       "progress_pct": 40.0,
       "trend": "progressing",
-      "days_since": 82,
+      "days_since": 83,
       "last_session": "2026-09-11",
       "category": "triceps",
       "equipment": "EZ bar"
@@ -18683,7 +18683,7 @@
       "all_time_1rm": 51.3,
       "progress_pct": 0.0,
       "trend": "new",
-      "days_since": 202,
+      "days_since": 203,
       "last_session": "2026-05-14",
       "category": "shoulders",
       "equipment": "dumbbell"
@@ -18974,7 +18974,7 @@
       "all_time_1rm": 60.0,
       "progress_pct": 28.5,
       "trend": "progressing",
-      "days_since": 113,
+      "days_since": 114,
       "last_session": "2026-08-11",
       "category": "biceps",
       "equipment": "machine"
@@ -19139,7 +19139,7 @@
       "all_time_1rm": 26.0,
       "progress_pct": 19.8,
       "trend": "pr",
-      "days_since": 176,
+      "days_since": 177,
       "last_session": "2026-06-09",
       "category": "shoulders",
       "equipment": "dumbbell"
@@ -19204,7 +19204,7 @@
       "all_time_1rm": 152.0,
       "progress_pct": 0.0,
       "trend": "new",
-      "days_since": 181,
+      "days_since": 182,
       "last_session": "2026-06-04",
       "category": "back",
       "equipment": "cable"
@@ -19269,7 +19269,7 @@
       "all_time_1rm": 126.0,
       "progress_pct": 0.0,
       "trend": "new",
-      "days_since": 174,
+      "days_since": 175,
       "last_session": "2026-06-11",
       "category": "back",
       "equipment": "machine"
@@ -19634,7 +19634,7 @@
       "all_time_1rm": 143.0,
       "progress_pct": 40.0,
       "trend": "progressing",
-      "days_since": 82,
+      "days_since": 83,
       "last_session": "2026-09-11",
       "category": null,
       "equipment": null
@@ -19849,7 +19849,7 @@
       "all_time_1rm": 80.0,
       "progress_pct": -8.4,
       "trend": "regressing",
-      "days_since": 100,
+      "days_since": 101,
       "last_session": "2026-08-24",
       "category": "core",
       "equipment": "machine"
@@ -19964,7 +19964,7 @@
       "all_time_1rm": 88.7,
       "progress_pct": -2.3,
       "trend": "plateau",
-      "days_since": 78,
+      "days_since": 79,
       "last_session": "2026-09-15",
       "category": "core",
       "equipment": "machine"
@@ -20029,7 +20029,7 @@
       "all_time_1rm": 17.9,
       "progress_pct": 0.0,
       "trend": "new",
-      "days_since": 106,
+      "days_since": 107,
       "last_session": "2026-08-18",
       "category": "forearms",
       "equipment": "dumbbell"
@@ -20181,7 +20181,7 @@
       "all_time_1rm": 26.7,
       "progress_pct": 21.4,
       "trend": "pr",
-      "days_since": 64,
+      "days_since": 65,
       "last_session": "2026-09-29",
       "category": "chest",
       "equipment": "cable"
@@ -20346,7 +20346,7 @@
       "all_time_1rm": 196.0,
       "progress_pct": 5.0,
       "trend": "progressing",
-      "days_since": 67,
+      "days_since": 68,
       "last_session": "2026-09-26",
       "category": "back",
       "equipment": "cable"
@@ -20661,7 +20661,7 @@
       "all_time_1rm": 16.7,
       "progress_pct": 25.6,
       "trend": "pr",
-      "days_since": 6,
+      "days_since": 7,
       "last_session": "2026-11-26",
       "category": "shoulders",
       "equipment": "cable"
@@ -21026,7 +21026,7 @@
       "all_time_1rm": 77.0,
       "progress_pct": 29.4,
       "trend": "pr",
-      "days_since": 2,
+      "days_since": 3,
       "last_session": "2026-11-30",
       "category": "triceps",
       "equipment": "cable"
@@ -21141,7 +21141,7 @@
       "all_time_1rm": 93.3,
       "progress_pct": 2.5,
       "trend": "progressing",
-      "days_since": 29,
+      "days_since": 30,
       "last_session": "2026-11-03",
       "category": "shoulders",
       "equipment": "machine"
@@ -21252,7 +21252,7 @@
       "all_time_1rm": 0,
       "progress_pct": 0,
       "trend": "new",
-      "days_since": 4,
+      "days_since": 5,
       "last_session": "2026-11-28",
       "category": "cardio",
       "equipment": "machine"
@@ -21291,7 +21291,7 @@
       "all_time_1rm": 0,
       "progress_pct": 0,
       "trend": "new",
-      "days_since": 22,
+      "days_since": 23,
       "last_session": "2026-11-10",
       "category": "core",
       "equipment": "bodyweight"
@@ -21406,7 +21406,7 @@
       "all_time_1rm": 156.0,
       "progress_pct": 11.4,
       "trend": "progressing",
-      "days_since": 0,
+      "days_since": 1,
       "last_session": "2026-12-02",
       "category": "shoulders",
       "equipment": "machine"
