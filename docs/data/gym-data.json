@@ -4,25 +4,25 @@
     "days_tracking": 265,
     "first_date": "2026-03-22",
     "last_date": "2026-12-11",
-    "total_sets": 1085,
-    "total_volume": 803404,
+    "total_sets": 1089,
+    "total_volume": 808165,
     "unique_exercises": 40,
     "streak_weeks": 19,
     "longest_streak": 19,
     "last_7_days": 1,
     "sessions_per_week": 2.4,
-    "generated_at": "2026-12-11T10:17:20.188695",
-    "strength_gain_this_week": 10.4,
-    "total_strength": 3778.1
+    "generated_at": "2026-12-11T10:22:10.266052",
+    "strength_gain_this_week": 79.1,
+    "total_strength": 3846.8
   },
   "story": {
     "journey_start": "2026-03-22",
     "journey_days": 265,
     "latest_date": "2026-12-11",
     "total_sessions": 89,
-    "total_sets": 1085,
-    "total_lbreps": 803404,
-    "total_kgreps": 364418,
+    "total_sets": 1089,
+    "total_lbreps": 808165,
+    "total_kgreps": 366578,
     "cut_start": "2026-05-18",
     "cut_day": 207,
     "cut_duration": 180,
@@ -133,9 +133,9 @@
   },
   "comparisons": {
     "this_week": {
-      "volume": 11077,
+      "volume": 15837,
       "sessions": 1,
-      "sets": 7
+      "sets": 11
     },
     "last_week": {
       "volume": 16858,
@@ -143,18 +143,18 @@
       "sets": 16
     },
     "this_month": {
-      "volume": 19127,
+      "volume": 23887,
       "sessions": 2,
-      "sets": 14
+      "sets": 18
     },
     "last_month": {
       "volume": 77362,
       "sessions": 9,
       "sets": 74
     },
-    "volume_wow_pct": -34.3,
+    "volume_wow_pct": -6.1,
     "sessions_wow_delta": -1,
-    "volume_mom_pct": -75.3
+    "volume_mom_pct": -69.1
   },
   "insights": [
     {
@@ -207,11 +207,6 @@
       "category": "chest"
     },
     {
-      "type": "volume_down",
-      "severity": "medium",
-      "text": "Weekly volume down 34.3% vs last week"
-    },
-    {
       "type": "breakthrough",
       "severity": "good",
       "text": "Seated Row Machine just hit a new PR \u2014 keep pushing",
@@ -246,6 +241,16 @@
       "category": "back"
     },
     {
+      "exercise": "Machine Shoulder Press",
+      "date": "2026-12-11",
+      "weight": 115.7,
+      "reps": 12,
+      "estimated_1rm": 162.0,
+      "previous_1rm": 93.3,
+      "gain": 68.7,
+      "category": "shoulders"
+    },
+    {
       "exercise": "Technogym Shoulder Press",
       "date": "2026-12-02",
       "weight": 120.0,
@@ -264,16 +269,6 @@
       "previous_1rm": 63.0,
       "gain": 3.7,
       "category": "back"
-    },
-    {
-      "exercise": "Straight Bar Pushdown",
-      "date": "2026-11-30",
-      "weight": 55.0,
-      "reps": 12,
-      "estimated_1rm": 77.0,
-      "previous_1rm": 73.3,
-      "gain": 3.7,
-      "category": "triceps"
     }
   ],
   "heatmap": [
@@ -1232,9 +1227,9 @@
     },
     {
       "category": "shoulders",
-      "current_strength": 137.1,
+      "current_strength": 160.0,
       "strength_30d_ago": 104.6,
-      "pct_change_30d": 31.1,
+      "pct_change_30d": 53.0,
       "top_exercise": "Reverse Fly Machine",
       "top_1rm": 162.0,
       "top_max_weight": 115.7,
@@ -1291,7 +1286,7 @@
         },
         {
           "week": "2026-12-07",
-          "strength": 137.1
+          "strength": 160.0
         }
       ],
       "last_trained": "2026-12-11"
@@ -1693,6 +1688,17 @@
           "equipment": "machine"
         },
         {
+          "name": "Machine Shoulder Press",
+          "total_sessions": 3,
+          "current_1rm": 162.0,
+          "current_max_weight": 115.7,
+          "all_time_1rm": 162.0,
+          "trend": "pr",
+          "days_since": 0,
+          "progress_pct": 78.0,
+          "equipment": "machine"
+        },
+        {
           "name": "Technogym Shoulder Press",
           "total_sessions": 2,
           "current_1rm": 156.0,
@@ -1713,17 +1719,6 @@
           "days_since": 15,
           "progress_pct": 25.6,
           "equipment": "cable"
-        },
-        {
-          "name": "Machine Shoulder Press",
-          "total_sessions": 2,
-          "current_1rm": 93.3,
-          "current_max_weight": 70.0,
-          "all_time_1rm": 93.3,
-          "trend": "progressing",
-          "days_since": 38,
-          "progress_pct": 2.5,
-          "equipment": "machine"
         },
         {
           "name": "Overhead Dumbbell Press",
@@ -18304,13 +18299,39 @@
               "distance_km": null,
               "incline": null,
               "speed_kmh": null
+            },
+            {
+              "set_number": 2,
+              "weight": 115.7,
+              "reps": 10,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 3,
+              "weight": 115.7,
+              "reps": 10,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
             }
           ],
           "max_weight": 115.7,
           "estimated_1rm": 162.0,
-          "total_volume": 1388,
-          "total_reps": 12,
-          "num_sets": 1
+          "total_volume": 3702,
+          "total_reps": 32,
+          "num_sets": 3
         }
       ],
       "total_sessions": 16,
@@ -21286,17 +21307,54 @@
           "total_volume": 2200,
           "total_reps": 34,
           "num_sets": 3
+        },
+        {
+          "date": "2026-12-11",
+          "location": "gym",
+          "sets": [
+            {
+              "set_number": 1,
+              "weight": 88.2,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 2,
+              "weight": 115.7,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            }
+          ],
+          "max_weight": 115.7,
+          "estimated_1rm": 162.0,
+          "total_volume": 2447,
+          "total_reps": 24,
+          "num_sets": 2
         }
       ],
-      "total_sessions": 2,
-      "current_max_weight": 70.0,
-      "current_1rm": 93.3,
-      "all_time_max_weight": 70.0,
-      "all_time_1rm": 93.3,
-      "progress_pct": 2.5,
-      "trend": "progressing",
-      "days_since": 38,
-      "last_session": "2026-11-03",
+      "total_sessions": 3,
+      "current_max_weight": 115.7,
+      "current_1rm": 162.0,
+      "all_time_max_weight": 115.7,
+      "all_time_1rm": 162.0,
+      "progress_pct": 78.0,
+      "trend": "pr",
+      "days_since": 0,
+      "last_session": "2026-12-11",
       "category": "shoulders",
       "equipment": "machine"
     },
