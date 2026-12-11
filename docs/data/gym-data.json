@@ -4,25 +4,25 @@
     "days_tracking": 265,
     "first_date": "2026-03-22",
     "last_date": "2026-12-11",
-    "total_sets": 1090,
-    "total_volume": 809206,
+    "total_sets": 1092,
+    "total_volume": 809426,
     "unique_exercises": 40,
     "streak_weeks": 19,
     "longest_streak": 19,
     "last_7_days": 1,
     "sessions_per_week": 2.4,
-    "generated_at": "2026-12-11T10:26:32.656555",
+    "generated_at": "2026-12-11T10:33:30.114588",
     "strength_gain_this_week": 79.1,
-    "total_strength": 3846.8
+    "total_strength": 3844.8
   },
   "story": {
     "journey_start": "2026-03-22",
     "journey_days": 265,
     "latest_date": "2026-12-11",
     "total_sessions": 89,
-    "total_sets": 1090,
-    "total_lbreps": 809206,
-    "total_kgreps": 367050,
+    "total_sets": 1092,
+    "total_lbreps": 809426,
+    "total_kgreps": 367150,
     "cut_start": "2026-05-18",
     "cut_day": 207,
     "cut_duration": 180,
@@ -133,9 +133,9 @@
   },
   "comparisons": {
     "this_week": {
-      "volume": 16879,
+      "volume": 17099,
       "sessions": 1,
-      "sets": 12
+      "sets": 14
     },
     "last_week": {
       "volume": 16858,
@@ -143,18 +143,18 @@
       "sets": 16
     },
     "this_month": {
-      "volume": 24929,
+      "volume": 25149,
       "sessions": 2,
-      "sets": 19
+      "sets": 21
     },
     "last_month": {
       "volume": 77362,
       "sessions": 9,
       "sets": 74
     },
-    "volume_wow_pct": 0.1,
+    "volume_wow_pct": 1.4,
     "sessions_wow_delta": -1,
-    "volume_mom_pct": -67.8
+    "volume_mom_pct": -67.5
   },
   "insights": [
     {
@@ -1688,6 +1688,17 @@
           "equipment": "machine"
         },
         {
+          "name": "Cable Lateral Raise",
+          "total_sessions": 7,
+          "current_1rm": 14.7,
+          "current_max_weight": 11.0,
+          "all_time_1rm": 16.7,
+          "trend": "progressing",
+          "days_since": 0,
+          "progress_pct": 10.5,
+          "equipment": "cable"
+        },
+        {
           "name": "Machine Shoulder Press",
           "total_sessions": 3,
           "current_1rm": 162.0,
@@ -1708,17 +1719,6 @@
           "days_since": 9,
           "progress_pct": 11.4,
           "equipment": "machine"
-        },
-        {
-          "name": "Cable Lateral Raise",
-          "total_sessions": 6,
-          "current_1rm": 16.7,
-          "current_max_weight": 12.5,
-          "all_time_1rm": 16.7,
-          "trend": "pr",
-          "days_since": 15,
-          "progress_pct": 25.6,
-          "equipment": "cable"
         },
         {
           "name": "Overhead Dumbbell Press",
@@ -20827,17 +20827,54 @@
           "total_volume": 355,
           "total_reps": 30,
           "num_sets": 3
+        },
+        {
+          "date": "2026-12-11",
+          "location": "gym",
+          "sets": [
+            {
+              "set_number": 1,
+              "weight": 11.0,
+              "reps": 10,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 2,
+              "weight": 11.0,
+              "reps": 10,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            }
+          ],
+          "max_weight": 11.0,
+          "estimated_1rm": 14.7,
+          "total_volume": 220,
+          "total_reps": 20,
+          "num_sets": 2
         }
       ],
-      "total_sessions": 6,
-      "current_max_weight": 12.5,
-      "current_1rm": 16.7,
+      "total_sessions": 7,
+      "current_max_weight": 11.0,
+      "current_1rm": 14.7,
       "all_time_max_weight": 12.5,
       "all_time_1rm": 16.7,
-      "progress_pct": 25.6,
-      "trend": "pr",
-      "days_since": 15,
-      "last_session": "2026-11-26",
+      "progress_pct": 10.5,
+      "trend": "progressing",
+      "days_since": 0,
+      "last_session": "2026-12-11",
       "category": "shoulders",
       "equipment": "cable"
     },
