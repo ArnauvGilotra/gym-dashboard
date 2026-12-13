@@ -4,25 +4,25 @@
     "days_tracking": 267,
     "first_date": "2026-03-22",
     "last_date": "2026-12-13",
-    "total_sets": 1101,
-    "total_volume": 818116,
+    "total_sets": 1102,
+    "total_volume": 818667,
     "unique_exercises": 40,
     "streak_weeks": 19,
     "longest_streak": 19,
     "last_7_days": 2,
     "sessions_per_week": 2.4,
-    "generated_at": "2026-12-13T10:50:24.154895",
+    "generated_at": "2026-12-13T10:52:52.991323",
     "strength_gain_this_week": 94.6,
-    "total_strength": 3877.6
+    "total_strength": 3875.9
   },
   "story": {
     "journey_start": "2026-03-22",
     "journey_days": 267,
     "latest_date": "2026-12-13",
     "total_sessions": 90,
-    "total_sets": 1101,
-    "total_lbreps": 818116,
-    "total_kgreps": 371092,
+    "total_sets": 1102,
+    "total_lbreps": 818667,
+    "total_kgreps": 371342,
     "cut_start": "2026-05-18",
     "cut_day": 209,
     "cut_duration": 180,
@@ -133,9 +133,9 @@
   },
   "comparisons": {
     "this_week": {
-      "volume": 25788,
+      "volume": 26339,
       "sessions": 2,
-      "sets": 23
+      "sets": 24
     },
     "last_week": {
       "volume": 16858,
@@ -143,18 +143,18 @@
       "sets": 16
     },
     "this_month": {
-      "volume": 33838,
+      "volume": 34389,
       "sessions": 3,
-      "sets": 30
+      "sets": 31
     },
     "last_month": {
       "volume": 77362,
       "sessions": 9,
       "sets": 74
     },
-    "volume_wow_pct": 53.0,
+    "volume_wow_pct": 56.2,
     "sessions_wow_delta": 0,
-    "volume_mom_pct": -56.3
+    "volume_mom_pct": -55.5
   },
   "insights": [
     {
@@ -195,6 +195,13 @@
     {
       "type": "stalled",
       "severity": "medium",
+      "text": "Preacher Curl is stalled at 73.5 lb est. 1RM",
+      "exercise": "Preacher Curl",
+      "category": "biceps"
+    },
+    {
+      "type": "stalled",
+      "severity": "medium",
       "text": "Hammer Curl is stalled at 46.3 lb est. 1RM",
       "exercise": "Hammer Curl",
       "category": "biceps"
@@ -214,7 +221,7 @@
     {
       "type": "volume_up",
       "severity": "good",
-      "text": "Weekly volume up 53.0% vs last week"
+      "text": "Weekly volume up 56.2% vs last week"
     }
   ],
   "recent_prs": [
@@ -1432,12 +1439,12 @@
     },
     {
       "category": "biceps",
-      "current_strength": 60.5,
+      "current_strength": 59.9,
       "strength_30d_ago": 61.2,
-      "pct_change_30d": -1.1,
+      "pct_change_30d": -2.1,
       "top_exercise": "Preacher Curl",
-      "top_1rm": 75.2,
-      "top_max_weight": 55.0,
+      "top_1rm": 73.5,
+      "top_max_weight": 55.1,
       "top_best_set": {
         "weight": 55.0,
         "reps": 12,
@@ -2033,6 +2040,17 @@
       "category": "biceps",
       "exercises": [
         {
+          "name": "Preacher Curl",
+          "total_sessions": 13,
+          "current_1rm": 73.5,
+          "current_max_weight": 55.1,
+          "all_time_1rm": 77.0,
+          "trend": "stalled",
+          "days_since": 0,
+          "progress_pct": 37.9,
+          "equipment": "dumbbell"
+        },
+        {
           "name": "Hammer Curl",
           "total_sessions": 17,
           "current_1rm": 46.3,
@@ -2041,17 +2059,6 @@
           "trend": "stalled",
           "days_since": 0,
           "progress_pct": 98.7,
-          "equipment": "dumbbell"
-        },
-        {
-          "name": "Preacher Curl",
-          "total_sessions": 12,
-          "current_1rm": 75.2,
-          "current_max_weight": 55.0,
-          "all_time_1rm": 77.0,
-          "trend": "plateau",
-          "days_since": 89,
-          "progress_pct": 41.1,
           "equipment": "dumbbell"
         },
         {
@@ -13811,17 +13818,41 @@
           "total_volume": 1800,
           "total_reps": 34,
           "num_sets": 3
+        },
+        {
+          "date": "2026-12-13",
+          "location": "gym",
+          "sets": [
+            {
+              "set_number": 1,
+              "weight": 55.1,
+              "reps": 10,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            }
+          ],
+          "max_weight": 55.1,
+          "estimated_1rm": 73.5,
+          "total_volume": 551,
+          "total_reps": 10,
+          "num_sets": 1
         }
       ],
-      "total_sessions": 12,
-      "current_max_weight": 55.0,
-      "current_1rm": 75.2,
-      "all_time_max_weight": 55.0,
+      "total_sessions": 13,
+      "current_max_weight": 55.1,
+      "current_1rm": 73.5,
+      "all_time_max_weight": 55.1,
       "all_time_1rm": 77.0,
-      "progress_pct": 41.1,
-      "trend": "plateau",
-      "days_since": 89,
-      "last_session": "2026-09-15",
+      "progress_pct": 37.9,
+      "trend": "stalled",
+      "days_since": 0,
+      "last_session": "2026-12-13",
       "category": "biceps",
       "equipment": "dumbbell"
     },
