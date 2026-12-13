@@ -4,25 +4,25 @@
     "days_tracking": 267,
     "first_date": "2026-03-22",
     "last_date": "2026-12-13",
-    "total_sets": 1097,
-    "total_volume": 813847,
+    "total_sets": 1098,
+    "total_volume": 814079,
     "unique_exercises": 40,
     "streak_weeks": 19,
     "longest_streak": 19,
     "last_7_days": 2,
     "sessions_per_week": 2.4,
-    "generated_at": "2026-12-13T10:41:31.498860",
+    "generated_at": "2026-12-13T10:43:30.216019",
     "strength_gain_this_week": 79.8,
-    "total_strength": 3859.9
+    "total_strength": 3862.1
   },
   "story": {
     "journey_start": "2026-03-22",
     "journey_days": 267,
     "latest_date": "2026-12-13",
     "total_sessions": 90,
-    "total_sets": 1097,
-    "total_lbreps": 813847,
-    "total_kgreps": 369155,
+    "total_sets": 1098,
+    "total_lbreps": 814079,
+    "total_kgreps": 369260,
     "cut_start": "2026-05-18",
     "cut_day": 209,
     "cut_duration": 180,
@@ -133,9 +133,9 @@
   },
   "comparisons": {
     "this_week": {
-      "volume": 21520,
+      "volume": 21751,
       "sessions": 2,
-      "sets": 19
+      "sets": 20
     },
     "last_week": {
       "volume": 16858,
@@ -143,18 +143,18 @@
       "sets": 16
     },
     "this_month": {
-      "volume": 29570,
+      "volume": 29801,
       "sessions": 3,
-      "sets": 26
+      "sets": 27
     },
     "last_month": {
       "volume": 77362,
       "sessions": 9,
       "sets": 74
     },
-    "volume_wow_pct": 27.7,
+    "volume_wow_pct": 29.0,
     "sessions_wow_delta": 0,
-    "volume_mom_pct": -61.8
+    "volume_mom_pct": -61.5
   },
   "insights": [
     {
@@ -195,6 +195,13 @@
     {
       "type": "stalled",
       "severity": "medium",
+      "text": "Hammer Curl is stalled at 46.3 lb est. 1RM",
+      "exercise": "Hammer Curl",
+      "category": "biceps"
+    },
+    {
+      "type": "stalled",
+      "severity": "medium",
       "text": "Pec Deck Machine is stalled at 153.3 lb est. 1RM",
       "exercise": "Pec Deck Machine",
       "category": "chest"
@@ -214,7 +221,7 @@
     {
       "type": "volume_up",
       "severity": "good",
-      "text": "Weekly volume up 27.7% vs last week"
+      "text": "Weekly volume up 29.0% vs last week"
     }
   ],
   "recent_prs": [
@@ -1432,9 +1439,9 @@
     },
     {
       "category": "biceps",
-      "current_strength": 59.8,
+      "current_strength": 60.5,
       "strength_30d_ago": 61.2,
-      "pct_change_30d": -2.3,
+      "pct_change_30d": -1.1,
       "top_exercise": "Preacher Curl",
       "top_1rm": 75.2,
       "top_max_weight": 55.0,
@@ -2035,12 +2042,12 @@
         {
           "name": "Hammer Curl",
           "total_sessions": 17,
-          "current_1rm": 44.1,
-          "current_max_weight": 33.1,
+          "current_1rm": 46.3,
+          "current_max_weight": 38.6,
           "all_time_1rm": 46.7,
-          "trend": "regressing",
+          "trend": "stalled",
           "days_since": 0,
-          "progress_pct": 89.3,
+          "progress_pct": 98.7,
           "equipment": "dumbbell"
         },
         {
@@ -15714,22 +15721,35 @@
               "distance_km": null,
               "incline": null,
               "speed_kmh": null
+            },
+            {
+              "set_number": 3,
+              "weight": 38.6,
+              "reps": 6,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
             }
           ],
-          "max_weight": 33.1,
-          "estimated_1rm": 44.1,
-          "total_volume": 607,
-          "total_reps": 20,
-          "num_sets": 2
+          "max_weight": 38.6,
+          "estimated_1rm": 46.3,
+          "total_volume": 839,
+          "total_reps": 26,
+          "num_sets": 3
         }
       ],
       "total_sessions": 17,
-      "current_max_weight": 33.1,
-      "current_1rm": 44.1,
-      "all_time_max_weight": 35.0,
+      "current_max_weight": 38.6,
+      "current_1rm": 46.3,
+      "all_time_max_weight": 38.6,
       "all_time_1rm": 46.7,
-      "progress_pct": 89.3,
-      "trend": "regressing",
+      "progress_pct": 98.7,
+      "trend": "stalled",
       "days_since": 0,
       "last_session": "2026-12-13",
       "category": "biceps",
