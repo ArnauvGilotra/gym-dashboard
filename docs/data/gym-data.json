@@ -4,25 +4,25 @@
     "days_tracking": 267,
     "first_date": "2026-03-22",
     "last_date": "2026-12-13",
-    "total_sets": 1098,
-    "total_volume": 814079,
+    "total_sets": 1101,
+    "total_volume": 818116,
     "unique_exercises": 40,
     "streak_weeks": 19,
     "longest_streak": 19,
     "last_7_days": 2,
     "sessions_per_week": 2.4,
-    "generated_at": "2026-12-13T10:43:30.216019",
-    "strength_gain_this_week": 79.8,
-    "total_strength": 3862.1
+    "generated_at": "2026-12-13T10:50:24.154895",
+    "strength_gain_this_week": 94.6,
+    "total_strength": 3877.6
   },
   "story": {
     "journey_start": "2026-03-22",
     "journey_days": 267,
     "latest_date": "2026-12-13",
     "total_sessions": 90,
-    "total_sets": 1098,
-    "total_lbreps": 814079,
-    "total_kgreps": 369260,
+    "total_sets": 1101,
+    "total_lbreps": 818116,
+    "total_kgreps": 371092,
     "cut_start": "2026-05-18",
     "cut_day": 209,
     "cut_duration": 180,
@@ -67,10 +67,10 @@
         "category": "chest",
         "first": "40\u00d710",
         "first_date": "2026-04-17",
-        "latest": "115\u00d710",
-        "latest_date": "2026-11-10",
-        "delta_lb": 75.0,
-        "sessions": 6
+        "latest": "123.5\u00d711",
+        "latest_date": "2026-12-13",
+        "delta_lb": 83.5,
+        "sessions": 7
       },
       {
         "lift": "Lat Pulldown",
@@ -133,9 +133,9 @@
   },
   "comparisons": {
     "this_week": {
-      "volume": 21751,
+      "volume": 25788,
       "sessions": 2,
-      "sets": 20
+      "sets": 23
     },
     "last_week": {
       "volume": 16858,
@@ -143,18 +143,18 @@
       "sets": 16
     },
     "this_month": {
-      "volume": 29801,
+      "volume": 33838,
       "sessions": 3,
-      "sets": 27
+      "sets": 30
     },
     "last_month": {
       "volume": 77362,
       "sessions": 9,
       "sets": 74
     },
-    "volume_wow_pct": 29.0,
+    "volume_wow_pct": 53.0,
     "sessions_wow_delta": 0,
-    "volume_mom_pct": -61.5
+    "volume_mom_pct": -56.3
   },
   "insights": [
     {
@@ -200,13 +200,6 @@
       "category": "biceps"
     },
     {
-      "type": "stalled",
-      "severity": "medium",
-      "text": "Pec Deck Machine is stalled at 153.3 lb est. 1RM",
-      "exercise": "Pec Deck Machine",
-      "category": "chest"
-    },
-    {
       "type": "breakthrough",
       "severity": "good",
       "text": "Seated Row Machine just hit a new PR \u2014 keep pushing",
@@ -221,7 +214,7 @@
     {
       "type": "volume_up",
       "severity": "good",
-      "text": "Weekly volume up 29.0% vs last week"
+      "text": "Weekly volume up 53.0% vs last week"
     }
   ],
   "recent_prs": [
@@ -233,6 +226,16 @@
       "estimated_1rm": 164.7,
       "previous_1rm": 164.0,
       "gain": 0.7,
+      "category": "chest"
+    },
+    {
+      "exercise": "Pec Deck Machine",
+      "date": "2026-12-13",
+      "weight": 123.5,
+      "reps": 11,
+      "estimated_1rm": 168.8,
+      "previous_1rm": 154.0,
+      "gain": 14.8,
       "category": "chest"
     },
     {
@@ -263,16 +266,6 @@
       "estimated_1rm": 162.0,
       "previous_1rm": 93.3,
       "gain": 68.7,
-      "category": "shoulders"
-    },
-    {
-      "exercise": "Technogym Shoulder Press",
-      "date": "2026-12-02",
-      "weight": 120.0,
-      "reps": 9,
-      "estimated_1rm": 156.0,
-      "previous_1rm": 140.0,
-      "gain": 16.0,
       "category": "shoulders"
     }
   ],
@@ -1307,15 +1300,15 @@
     },
     {
       "category": "chest",
-      "current_strength": 138.7,
+      "current_strength": 143.8,
       "strength_30d_ago": 130.7,
-      "pct_change_30d": 6.1,
-      "top_exercise": "Chest Press Machine",
-      "top_1rm": 164.7,
+      "pct_change_30d": 10.0,
+      "top_exercise": "Pec Deck Machine",
+      "top_1rm": 168.8,
       "top_max_weight": 123.5,
       "top_best_set": {
         "weight": 123.5,
-        "reps": 10,
+        "reps": 11,
         "date": "2026-12-13"
       },
       "exercise_count": 5,
@@ -1366,7 +1359,7 @@
         },
         {
           "week": "2026-12-07",
-          "strength": 138.9
+          "strength": 143.8
         }
       ],
       "last_trained": "2026-12-13"
@@ -1940,6 +1933,17 @@
           "equipment": "machine"
         },
         {
+          "name": "Pec Deck Machine",
+          "total_sessions": 7,
+          "current_1rm": 168.8,
+          "current_max_weight": 123.5,
+          "all_time_1rm": 168.8,
+          "trend": "pr",
+          "days_since": 0,
+          "progress_pct": 216.7,
+          "equipment": "machine"
+        },
+        {
           "name": "Incline Dumbbell Press",
           "total_sessions": 18,
           "current_1rm": 57.0,
@@ -1949,17 +1953,6 @@
           "days_since": 23,
           "progress_pct": 125.3,
           "equipment": "dumbbell"
-        },
-        {
-          "name": "Pec Deck Machine",
-          "total_sessions": 6,
-          "current_1rm": 153.3,
-          "current_max_weight": 115.0,
-          "all_time_1rm": 154.0,
-          "trend": "stalled",
-          "days_since": 33,
-          "progress_pct": 187.6,
-          "equipment": "machine"
         },
         {
           "name": "High to Low Cable Fly",
@@ -17618,17 +17611,67 @@
           "total_volume": 3620,
           "total_reps": 33,
           "num_sets": 3
+        },
+        {
+          "date": "2026-12-13",
+          "location": "gym",
+          "sets": [
+            {
+              "set_number": 1,
+              "weight": 107.5,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 2,
+              "weight": 115.7,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 3,
+              "weight": 123.5,
+              "reps": 11,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            }
+          ],
+          "max_weight": 123.5,
+          "estimated_1rm": 168.8,
+          "total_volume": 4037,
+          "total_reps": 35,
+          "num_sets": 3
         }
       ],
-      "total_sessions": 6,
-      "current_max_weight": 115.0,
-      "current_1rm": 153.3,
-      "all_time_max_weight": 115.0,
-      "all_time_1rm": 154.0,
-      "progress_pct": 187.6,
-      "trend": "stalled",
-      "days_since": 33,
-      "last_session": "2026-11-10",
+      "total_sessions": 7,
+      "current_max_weight": 123.5,
+      "current_1rm": 168.8,
+      "all_time_max_weight": 123.5,
+      "all_time_1rm": 168.8,
+      "progress_pct": 216.7,
+      "trend": "pr",
+      "days_since": 0,
+      "last_session": "2026-12-13",
       "category": "chest",
       "equipment": "machine"
     },
