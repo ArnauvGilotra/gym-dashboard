@@ -4,14 +4,14 @@
     "days_tracking": 267,
     "first_date": "2026-03-22",
     "last_date": "2026-12-13",
-    "total_sets": 1102,
-    "total_volume": 818667,
+    "total_sets": 1103,
+    "total_volume": 819218,
     "unique_exercises": 40,
     "streak_weeks": 19,
     "longest_streak": 19,
     "last_7_days": 2,
     "sessions_per_week": 2.4,
-    "generated_at": "2026-12-13T10:52:52.991323",
+    "generated_at": "2026-12-13T10:55:42.173227",
     "strength_gain_this_week": 94.6,
     "total_strength": 3875.9
   },
@@ -20,9 +20,9 @@
     "journey_days": 267,
     "latest_date": "2026-12-13",
     "total_sessions": 90,
-    "total_sets": 1102,
-    "total_lbreps": 818667,
-    "total_kgreps": 371342,
+    "total_sets": 1103,
+    "total_lbreps": 819218,
+    "total_kgreps": 371591,
     "cut_start": "2026-05-18",
     "cut_day": 209,
     "cut_duration": 180,
@@ -133,9 +133,9 @@
   },
   "comparisons": {
     "this_week": {
-      "volume": 26339,
+      "volume": 26890,
       "sessions": 2,
-      "sets": 24
+      "sets": 25
     },
     "last_week": {
       "volume": 16858,
@@ -143,18 +143,18 @@
       "sets": 16
     },
     "this_month": {
-      "volume": 34389,
+      "volume": 34940,
       "sessions": 3,
-      "sets": 31
+      "sets": 32
     },
     "last_month": {
       "volume": 77362,
       "sessions": 9,
       "sets": 74
     },
-    "volume_wow_pct": 56.2,
+    "volume_wow_pct": 59.5,
     "sessions_wow_delta": 0,
-    "volume_mom_pct": -55.5
+    "volume_mom_pct": -54.8
   },
   "insights": [
     {
@@ -221,7 +221,7 @@
     {
       "type": "volume_up",
       "severity": "good",
-      "text": "Weekly volume up 56.2% vs last week"
+      "text": "Weekly volume up 59.5% vs last week"
     }
   ],
   "recent_prs": [
@@ -13835,13 +13835,26 @@
               "distance_km": null,
               "incline": null,
               "speed_kmh": null
+            },
+            {
+              "set_number": 2,
+              "weight": 55.1,
+              "reps": 10,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
             }
           ],
           "max_weight": 55.1,
           "estimated_1rm": 73.5,
-          "total_volume": 551,
-          "total_reps": 10,
-          "num_sets": 1
+          "total_volume": 1102,
+          "total_reps": 20,
+          "num_sets": 2
         }
       ],
       "total_sessions": 13,
