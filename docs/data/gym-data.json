@@ -4,25 +4,25 @@
     "days_tracking": 272,
     "first_date": "2026-03-22",
     "last_date": "2026-12-18",
-    "total_sets": 1104,
-    "total_volume": 819769,
+    "total_sets": 1110,
+    "total_volume": 833163,
     "unique_exercises": 40,
     "streak_weeks": 20,
     "longest_streak": 20,
     "last_7_days": 3,
     "sessions_per_week": 2.3,
-    "generated_at": "2026-12-18T10:30:26.190828",
-    "strength_gain_this_week": 15.5,
-    "total_strength": 3875.9
+    "generated_at": "2026-12-18T10:31:26.687402",
+    "strength_gain_this_week": 49.9,
+    "total_strength": 3904.3
   },
   "story": {
     "journey_start": "2026-03-22",
     "journey_days": 272,
     "latest_date": "2026-12-18",
     "total_sessions": 91,
-    "total_sets": 1104,
-    "total_lbreps": 819769,
-    "total_kgreps": 371841,
+    "total_sets": 1110,
+    "total_lbreps": 833163,
+    "total_kgreps": 377917,
     "cut_start": "2026-05-18",
     "cut_day": 214,
     "cut_duration": 180,
@@ -33,6 +33,16 @@
     "target_kg": 76,
     "transformations": [
       {
+        "lift": "Leg Press",
+        "category": "legs",
+        "first": "120\u00d712",
+        "first_date": "2026-03-24",
+        "latest": "264.6\u00d712",
+        "latest_date": "2026-12-18",
+        "delta_lb": 144.6,
+        "sessions": 17
+      },
+      {
         "lift": "Calf Raise",
         "category": "legs",
         "first": "50\u00d724",
@@ -41,16 +51,6 @@
         "latest_date": "2026-11-24",
         "delta_lb": 130.0,
         "sessions": 15
-      },
-      {
-        "lift": "Leg Press",
-        "category": "legs",
-        "first": "120\u00d712",
-        "first_date": "2026-03-24",
-        "latest": "240\u00d712",
-        "latest_date": "2026-11-24",
-        "delta_lb": 120.0,
-        "sessions": 16
       },
       {
         "lift": "Seated Row Machine",
@@ -87,10 +87,10 @@
         "category": "legs",
         "first": "55\u00d712",
         "first_date": "2026-03-24",
-        "latest": "125\u00d710",
-        "latest_date": "2026-11-24",
-        "delta_lb": 70.0,
-        "sessions": 16
+        "latest": "115.7\u00d712",
+        "latest_date": "2026-12-18",
+        "delta_lb": 60.7,
+        "sessions": 17
       }
     ],
     "chapters": [
@@ -133,9 +133,9 @@
   },
   "comparisons": {
     "this_week": {
-      "volume": 0,
-      "sessions": 0,
-      "sets": 0
+      "volume": 13394,
+      "sessions": 1,
+      "sets": 6
     },
     "last_week": {
       "volume": 27441,
@@ -143,18 +143,18 @@
       "sets": 26
     },
     "this_month": {
-      "volume": 35491,
-      "sessions": 3,
-      "sets": 33
+      "volume": 48885,
+      "sessions": 4,
+      "sets": 39
     },
     "last_month": {
       "volume": 77362,
       "sessions": 9,
       "sets": 74
     },
-    "volume_wow_pct": -100.0,
-    "sessions_wow_delta": -2,
-    "volume_mom_pct": -54.1
+    "volume_wow_pct": -51.2,
+    "sessions_wow_delta": -1,
+    "volume_mom_pct": -36.8
   },
   "insights": [
     {
@@ -163,13 +163,6 @@
       "text": "Triceps hasn't been trained in 18 days",
       "category": "triceps",
       "days": 18
-    },
-    {
-      "type": "neglected",
-      "severity": "high",
-      "text": "Legs hasn't been trained in 24 days",
-      "category": "legs",
-      "days": 24
     },
     {
       "type": "neglected",
@@ -184,11 +177,6 @@
       "text": "Forearms hasn't been trained in 122 days",
       "category": "forearms",
       "days": 122
-    },
-    {
-      "type": "dropoff",
-      "severity": "high",
-      "text": "No sessions logged this week yet"
     },
     {
       "type": "stalled",
@@ -214,7 +202,7 @@
     {
       "type": "volume_down",
       "severity": "medium",
-      "text": "Weekly volume down 100.0% vs last week"
+      "text": "Weekly volume down 51.2% vs last week"
     },
     {
       "type": "breakthrough",
@@ -230,6 +218,16 @@
     }
   ],
   "recent_prs": [
+    {
+      "exercise": "Leg Press",
+      "date": "2026-12-18",
+      "weight": 264.6,
+      "reps": 12,
+      "estimated_1rm": 370.4,
+      "previous_1rm": 336.0,
+      "gain": 34.4,
+      "category": "legs"
+    },
     {
       "exercise": "Chest Press Machine",
       "date": "2026-12-13",
@@ -269,16 +267,6 @@
       "previous_1rm": 196.0,
       "gain": 2.4,
       "category": "back"
-    },
-    {
-      "exercise": "Machine Shoulder Press",
-      "date": "2026-12-11",
-      "weight": 115.7,
-      "reps": 12,
-      "estimated_1rm": 162.0,
-      "previous_1rm": 93.3,
-      "gain": 68.7,
-      "category": "shoulders"
     }
   ],
   "heatmap": [
@@ -1109,21 +1097,29 @@
       ],
       "focus": "Chest + Biceps (Cult India)",
       "location": "gym"
+    },
+    {
+      "date": "2026-12-18",
+      "muscles": [
+        "legs"
+      ],
+      "focus": "Legs (Cult India)",
+      "location": "gym"
     }
   ],
   "muscle_strength": [
     {
       "category": "legs",
-      "current_strength": 258.0,
+      "current_strength": 267.5,
       "strength_30d_ago": 248.9,
-      "pct_change_30d": 3.7,
+      "pct_change_30d": 7.5,
       "top_exercise": "Leg Press",
-      "top_1rm": 336.0,
-      "top_max_weight": 240.0,
+      "top_1rm": 370.4,
+      "top_max_weight": 264.6,
       "top_best_set": {
-        "weight": 240.0,
+        "weight": 264.6,
         "reps": 12,
-        "date": "2026-11-24"
+        "date": "2026-12-18"
       },
       "exercise_count": 4,
       "trend": [
@@ -1173,10 +1169,10 @@
         },
         {
           "week": "2026-12-14",
-          "strength": 258.0
+          "strength": 269.5
         }
       ],
-      "last_trained": "2026-11-24"
+      "last_trained": "2026-12-18"
     },
     {
       "category": "back",
@@ -1995,6 +1991,28 @@
       "category": "legs",
       "exercises": [
         {
+          "name": "Leg Extension",
+          "total_sessions": 17,
+          "current_1rm": 162.0,
+          "current_max_weight": 115.7,
+          "all_time_1rm": 168.0,
+          "trend": "progressing",
+          "days_since": 0,
+          "progress_pct": 110.4,
+          "equipment": "machine"
+        },
+        {
+          "name": "Leg Press",
+          "total_sessions": 17,
+          "current_1rm": 370.4,
+          "current_max_weight": 264.6,
+          "all_time_1rm": 370.4,
+          "trend": "pr",
+          "days_since": 0,
+          "progress_pct": 120.5,
+          "equipment": "machine"
+        },
+        {
           "name": "Calf Raise",
           "total_sessions": 15,
           "current_1rm": 270.0,
@@ -2014,28 +2032,6 @@
           "trend": "regressing",
           "days_since": 24,
           "progress_pct": 42.9,
-          "equipment": "machine"
-        },
-        {
-          "name": "Leg Extension",
-          "total_sessions": 16,
-          "current_1rm": 168.0,
-          "current_max_weight": 125.0,
-          "all_time_1rm": 168.0,
-          "trend": "pr",
-          "days_since": 24,
-          "progress_pct": 118.2,
-          "equipment": "machine"
-        },
-        {
-          "name": "Leg Press",
-          "total_sessions": 16,
-          "current_1rm": 336.0,
-          "current_max_weight": 240.0,
-          "all_time_1rm": 336.0,
-          "trend": "pr",
-          "days_since": 24,
-          "progress_pct": 100.0,
           "equipment": "machine"
         }
       ],
@@ -7682,17 +7678,67 @@
           "total_volume": 4070,
           "total_reps": 34,
           "num_sets": 3
+        },
+        {
+          "date": "2026-12-18",
+          "location": "gym",
+          "sets": [
+            {
+              "set_number": 1,
+              "weight": 99.2,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 2,
+              "weight": 107.5,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 3,
+              "weight": 115.7,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            }
+          ],
+          "max_weight": 115.7,
+          "estimated_1rm": 162.0,
+          "total_volume": 3869,
+          "total_reps": 36,
+          "num_sets": 3
         }
       ],
-      "total_sessions": 16,
-      "current_max_weight": 125.0,
-      "current_1rm": 168.0,
+      "total_sessions": 17,
+      "current_max_weight": 115.7,
+      "current_1rm": 162.0,
       "all_time_max_weight": 125.0,
       "all_time_1rm": 168.0,
-      "progress_pct": 118.2,
-      "trend": "pr",
-      "days_since": 24,
-      "last_session": "2026-11-24",
+      "progress_pct": 110.4,
+      "trend": "progressing",
+      "days_since": 0,
+      "last_session": "2026-12-18",
       "category": "legs",
       "equipment": "machine"
     },
@@ -8536,17 +8582,67 @@
           "total_volume": 7920,
           "total_reps": 36,
           "num_sets": 3
+        },
+        {
+          "date": "2026-12-18",
+          "location": "gym",
+          "sets": [
+            {
+              "set_number": 1,
+              "weight": 264.6,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": "Cult India: Life Fitness plate-loaded linear leg press, 120 kg, not comparable to Toronto machine",
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 2,
+              "weight": 264.6,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": "Cult India: Life Fitness plate-loaded linear leg press, 120 kg, not comparable to Toronto machine",
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 3,
+              "weight": 264.6,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": "Cult India: Life Fitness plate-loaded linear leg press, 120 kg, not comparable to Toronto machine",
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            }
+          ],
+          "max_weight": 264.6,
+          "estimated_1rm": 370.4,
+          "total_volume": 9526,
+          "total_reps": 36,
+          "num_sets": 3
         }
       ],
-      "total_sessions": 16,
-      "current_max_weight": 240.0,
-      "current_1rm": 336.0,
-      "all_time_max_weight": 240.0,
-      "all_time_1rm": 336.0,
-      "progress_pct": 100.0,
+      "total_sessions": 17,
+      "current_max_weight": 264.6,
+      "current_1rm": 370.4,
+      "all_time_max_weight": 264.6,
+      "all_time_1rm": 370.4,
+      "progress_pct": 120.5,
       "trend": "pr",
-      "days_since": 24,
-      "last_session": "2026-11-24",
+      "days_since": 0,
+      "last_session": "2026-12-18",
       "category": "legs",
       "equipment": "machine"
     },
