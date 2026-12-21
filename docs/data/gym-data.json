@@ -4,25 +4,25 @@
     "days_tracking": 275,
     "first_date": "2026-03-22",
     "last_date": "2026-12-21",
-    "total_sets": 1116,
-    "total_volume": 841022,
+    "total_sets": 1120,
+    "total_volume": 844110,
     "unique_exercises": 40,
     "streak_weeks": 21,
     "longest_streak": 21,
     "last_7_days": 2,
     "sessions_per_week": 2.3,
-    "generated_at": "2026-12-21T10:08:40.469249",
+    "generated_at": "2026-12-21T10:15:58.404898",
     "strength_gain_this_week": 34.4,
-    "total_strength": 3896.1
+    "total_strength": 3867.4
   },
   "story": {
     "journey_start": "2026-03-22",
     "journey_days": 275,
     "latest_date": "2026-12-21",
     "total_sessions": 92,
-    "total_sets": 1116,
-    "total_lbreps": 841022,
-    "total_kgreps": 381482,
+    "total_sets": 1120,
+    "total_lbreps": 844110,
+    "total_kgreps": 382882,
     "cut_start": "2026-05-18",
     "cut_day": 217,
     "cut_duration": 180,
@@ -133,9 +133,9 @@
   },
   "comparisons": {
     "this_week": {
-      "volume": 4993,
+      "volume": 8081,
       "sessions": 1,
-      "sets": 3
+      "sets": 7
     },
     "last_week": {
       "volume": 16260,
@@ -143,27 +143,20 @@
       "sets": 9
     },
     "this_month": {
-      "volume": 56745,
+      "volume": 59833,
       "sessions": 5,
-      "sets": 45
+      "sets": 49
     },
     "last_month": {
       "volume": 77362,
       "sessions": 9,
       "sets": 74
     },
-    "volume_wow_pct": -69.3,
+    "volume_wow_pct": -50.3,
     "sessions_wow_delta": 0,
-    "volume_mom_pct": -26.7
+    "volume_mom_pct": -22.7
   },
   "insights": [
-    {
-      "type": "neglected",
-      "severity": "high",
-      "text": "Triceps hasn't been trained in 21 days",
-      "category": "triceps",
-      "days": 21
-    },
     {
       "type": "neglected",
       "severity": "high",
@@ -209,7 +202,7 @@
     {
       "type": "volume_down",
       "severity": "medium",
-      "text": "Weekly volume down 69.3% vs last week"
+      "text": "Weekly volume down 50.3% vs last week"
     },
     {
       "type": "breakthrough",
@@ -1116,7 +1109,8 @@
     {
       "date": "2026-12-21",
       "muscles": [
-        "back"
+        "back",
+        "triceps"
       ],
       "focus": "Back + Triceps (Cult India)",
       "location": "gym"
@@ -1191,9 +1185,9 @@
     },
     {
       "category": "back",
-      "current_strength": 201.7,
+      "current_strength": 193.9,
       "strength_30d_ago": 205.3,
-      "pct_change_30d": -1.8,
+      "pct_change_30d": -5.6,
       "top_exercise": "Lat Pulldown",
       "top_1rm": 219.9,
       "top_max_weight": 165.3,
@@ -1521,12 +1515,12 @@
     },
     {
       "category": "triceps",
-      "current_strength": 56.2,
+      "current_strength": 54.4,
       "strength_30d_ago": 56.8,
-      "pct_change_30d": -1.1,
+      "pct_change_30d": -4.2,
       "top_exercise": "Straight Bar Pushdown",
-      "top_1rm": 77.0,
-      "top_max_weight": 57.5,
+      "top_1rm": 71.6,
+      "top_max_weight": 55.1,
       "top_best_set": {
         "weight": 55.0,
         "reps": 12,
@@ -1583,7 +1577,7 @@
           "strength": 58.0
         }
       ],
-      "last_trained": "2026-11-30"
+      "last_trained": "2026-12-21"
     },
     {
       "category": "forearms",
@@ -1824,13 +1818,13 @@
         },
         {
           "name": "Seated Cable Row",
-          "total_sessions": 4,
-          "current_1rm": 198.4,
-          "current_max_weight": 148.8,
+          "total_sessions": 5,
+          "current_1rm": 175.1,
+          "current_max_weight": 125.1,
           "all_time_1rm": 198.4,
-          "trend": "pr",
-          "days_since": 10,
-          "progress_pct": 14.5,
+          "trend": "regressing",
+          "days_since": 0,
+          "progress_pct": 1.0,
           "equipment": "cable"
         },
         {
@@ -1885,13 +1879,13 @@
       "exercises": [
         {
           "name": "Straight Bar Pushdown",
-          "total_sessions": 7,
-          "current_1rm": 77.0,
-          "current_max_weight": 57.5,
+          "total_sessions": 8,
+          "current_1rm": 71.6,
+          "current_max_weight": 55.1,
           "all_time_1rm": 77.0,
-          "trend": "pr",
-          "days_since": 21,
-          "progress_pct": 29.4,
+          "trend": "progressing",
+          "days_since": 0,
+          "progress_pct": 20.3,
           "equipment": "cable"
         },
         {
@@ -20942,17 +20936,41 @@
           "total_volume": 4464,
           "total_reps": 34,
           "num_sets": 3
+        },
+        {
+          "date": "2026-12-21",
+          "location": "gym",
+          "sets": [
+            {
+              "set_number": 1,
+              "weight": 125.1,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            }
+          ],
+          "max_weight": 125.1,
+          "estimated_1rm": 175.1,
+          "total_volume": 1501,
+          "total_reps": 12,
+          "num_sets": 1
         }
       ],
-      "total_sessions": 4,
-      "current_max_weight": 148.8,
-      "current_1rm": 198.4,
+      "total_sessions": 5,
+      "current_max_weight": 125.1,
+      "current_1rm": 175.1,
       "all_time_max_weight": 148.8,
       "all_time_1rm": 198.4,
-      "progress_pct": 14.5,
-      "trend": "pr",
-      "days_since": 10,
-      "last_session": "2026-12-11",
+      "progress_pct": 1.0,
+      "trend": "regressing",
+      "days_since": 0,
+      "last_session": "2026-12-21",
       "category": "back",
       "equipment": "cable"
     },
@@ -21659,17 +21677,67 @@
           "total_volume": 1778,
           "total_reps": 33,
           "num_sets": 3
+        },
+        {
+          "date": "2026-12-21",
+          "location": "gym",
+          "sets": [
+            {
+              "set_number": 2,
+              "weight": 49.6,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 3,
+              "weight": 55.1,
+              "reps": 9,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 4,
+              "weight": 55.1,
+              "reps": 9,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            }
+          ],
+          "max_weight": 55.1,
+          "estimated_1rm": 71.6,
+          "total_volume": 1587,
+          "total_reps": 30,
+          "num_sets": 3
         }
       ],
-      "total_sessions": 7,
-      "current_max_weight": 57.5,
-      "current_1rm": 77.0,
+      "total_sessions": 8,
+      "current_max_weight": 55.1,
+      "current_1rm": 71.6,
       "all_time_max_weight": 57.5,
       "all_time_1rm": 77.0,
-      "progress_pct": 29.4,
-      "trend": "pr",
-      "days_since": 21,
-      "last_session": "2026-11-30",
+      "progress_pct": 20.3,
+      "trend": "progressing",
+      "days_since": 0,
+      "last_session": "2026-12-21",
       "category": "triceps",
       "equipment": "cable"
     },
