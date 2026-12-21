@@ -4,25 +4,25 @@
     "days_tracking": 275,
     "first_date": "2026-03-22",
     "last_date": "2026-12-21",
-    "total_sets": 1114,
-    "total_volume": 837814,
+    "total_sets": 1116,
+    "total_volume": 841022,
     "unique_exercises": 40,
     "streak_weeks": 21,
     "longest_streak": 21,
     "last_7_days": 2,
     "sessions_per_week": 2.3,
-    "generated_at": "2026-12-21T09:58:48.992820",
+    "generated_at": "2026-12-21T10:08:40.469249",
     "strength_gain_this_week": 34.4,
-    "total_strength": 3884.5
+    "total_strength": 3896.1
   },
   "story": {
     "journey_start": "2026-03-22",
     "journey_days": 275,
     "latest_date": "2026-12-21",
     "total_sessions": 92,
-    "total_sets": 1114,
-    "total_lbreps": 837814,
-    "total_kgreps": 380026,
+    "total_sets": 1116,
+    "total_lbreps": 841022,
+    "total_kgreps": 381482,
     "cut_start": "2026-05-18",
     "cut_day": 217,
     "cut_duration": 180,
@@ -73,6 +73,16 @@
         "sessions": 7
       },
       {
+        "lift": "Lat Pulldown",
+        "category": "back",
+        "first": "95\u00d714",
+        "first_date": "2026-03-22",
+        "latest": "165.3\u00d78",
+        "latest_date": "2026-12-21",
+        "delta_lb": 70.3,
+        "sessions": 27
+      },
+      {
         "lift": "Leg Extension",
         "category": "legs",
         "first": "55\u00d712",
@@ -81,16 +91,6 @@
         "latest_date": "2026-12-18",
         "delta_lb": 60.7,
         "sessions": 17
-      },
-      {
-        "lift": "Reverse Fly Machine",
-        "category": "shoulders",
-        "first": "60\u00d712",
-        "first_date": "2026-04-19",
-        "latest": "115.7\u00d712",
-        "latest_date": "2026-12-11",
-        "delta_lb": 55.7,
-        "sessions": 16
       }
     ],
     "chapters": [
@@ -133,9 +133,9 @@
   },
   "comparisons": {
     "this_week": {
-      "volume": 1786,
+      "volume": 4993,
       "sessions": 1,
-      "sets": 1
+      "sets": 3
     },
     "last_week": {
       "volume": 16260,
@@ -143,18 +143,18 @@
       "sets": 9
     },
     "this_month": {
-      "volume": 53537,
+      "volume": 56745,
       "sessions": 5,
-      "sets": 43
+      "sets": 45
     },
     "last_month": {
       "volume": 77362,
       "sessions": 9,
       "sets": 74
     },
-    "volume_wow_pct": -89.0,
+    "volume_wow_pct": -69.3,
     "sessions_wow_delta": 0,
-    "volume_mom_pct": -30.8
+    "volume_mom_pct": -26.7
   },
   "insights": [
     {
@@ -209,7 +209,7 @@
     {
       "type": "volume_down",
       "severity": "medium",
-      "text": "Weekly volume down 89.0% vs last week"
+      "text": "Weekly volume down 69.3% vs last week"
     },
     {
       "type": "breakthrough",
@@ -1191,12 +1191,12 @@
     },
     {
       "category": "back",
-      "current_strength": 197.8,
+      "current_strength": 201.7,
       "strength_30d_ago": 205.3,
-      "pct_change_30d": -3.7,
+      "pct_change_30d": -1.8,
       "top_exercise": "Lat Pulldown",
-      "top_1rm": 208.3,
-      "top_max_weight": 148.8,
+      "top_1rm": 219.9,
+      "top_max_weight": 165.3,
       "top_best_set": {
         "weight": 175.0,
         "reps": 10,
@@ -1814,12 +1814,12 @@
         {
           "name": "Lat Pulldown",
           "total_sessions": 27,
-          "current_1rm": 208.3,
-          "current_max_weight": 148.8,
+          "current_1rm": 219.9,
+          "current_max_weight": 165.3,
           "all_time_1rm": 233.3,
           "trend": "regressing",
           "days_since": 0,
-          "progress_pct": 49.5,
+          "progress_pct": 57.9,
           "equipment": "cable"
         },
         {
@@ -3731,21 +3731,47 @@
               "distance_km": null,
               "incline": null,
               "speed_kmh": null
+            },
+            {
+              "set_number": 2,
+              "weight": 157.1,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 3,
+              "weight": 165.3,
+              "reps": 8,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
             }
           ],
-          "max_weight": 148.8,
-          "estimated_1rm": 208.3,
-          "total_volume": 1786,
-          "total_reps": 12,
-          "num_sets": 1
+          "max_weight": 165.3,
+          "estimated_1rm": 219.9,
+          "total_volume": 4993,
+          "total_reps": 32,
+          "num_sets": 3
         }
       ],
       "total_sessions": 27,
-      "current_max_weight": 148.8,
-      "current_1rm": 208.3,
+      "current_max_weight": 165.3,
+      "current_1rm": 219.9,
       "all_time_max_weight": 180.0,
       "all_time_1rm": 233.3,
-      "progress_pct": 49.5,
+      "progress_pct": 57.9,
       "trend": "regressing",
       "days_since": 0,
       "last_session": "2026-12-21",
