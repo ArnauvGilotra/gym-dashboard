@@ -4,25 +4,25 @@
     "days_tracking": 278,
     "first_date": "2026-03-22",
     "last_date": "2026-12-24",
-    "total_sets": 1123,
-    "total_volume": 848674,
+    "total_sets": 1135,
+    "total_volume": 860042,
     "unique_exercises": 40,
     "streak_weeks": 21,
     "longest_streak": 21,
     "last_7_days": 3,
     "sessions_per_week": 2.3,
-    "generated_at": "2026-12-24T10:32:33.112779",
+    "generated_at": "2026-12-24T10:33:33.590759",
     "strength_gain_this_week": 44.3,
-    "total_strength": 3874.8
+    "total_strength": 3892.5
   },
   "story": {
     "journey_start": "2026-03-22",
     "journey_days": 278,
     "latest_date": "2026-12-24",
     "total_sessions": 93,
-    "total_sets": 1123,
-    "total_lbreps": 848674,
-    "total_kgreps": 384953,
+    "total_sets": 1135,
+    "total_lbreps": 860042,
+    "total_kgreps": 390109,
     "cut_start": "2026-05-18",
     "cut_day": 220,
     "cut_duration": 180,
@@ -67,10 +67,10 @@
         "category": "chest",
         "first": "40\u00d710",
         "first_date": "2026-04-17",
-        "latest": "123.5\u00d711",
-        "latest_date": "2026-12-13",
+        "latest": "123.5\u00d710",
+        "latest_date": "2026-12-24",
         "delta_lb": 83.5,
-        "sessions": 7
+        "sessions": 8
       },
       {
         "lift": "Lat Pulldown",
@@ -133,9 +133,9 @@
   },
   "comparisons": {
     "this_week": {
-      "volume": 12645,
+      "volume": 24013,
       "sessions": 2,
-      "sets": 10
+      "sets": 22
     },
     "last_week": {
       "volume": 16260,
@@ -143,18 +143,18 @@
       "sets": 9
     },
     "this_month": {
-      "volume": 64396,
+      "volume": 75764,
       "sessions": 6,
-      "sets": 52
+      "sets": 64
     },
     "last_month": {
       "volume": 77362,
       "sessions": 9,
       "sets": 74
     },
-    "volume_wow_pct": -22.2,
+    "volume_wow_pct": 47.7,
     "sessions_wow_delta": 1,
-    "volume_mom_pct": -16.8
+    "volume_mom_pct": -2.1
   },
   "insights": [
     {
@@ -172,20 +172,6 @@
       "days": 128
     },
     {
-      "type": "neglected",
-      "severity": "medium",
-      "text": "Shoulders hasn't been trained in 13 days",
-      "category": "shoulders",
-      "days": 13
-    },
-    {
-      "type": "neglected",
-      "severity": "medium",
-      "text": "Biceps hasn't been trained in 11 days",
-      "category": "biceps",
-      "days": 11
-    },
-    {
       "type": "stalled",
       "severity": "medium",
       "text": "Calf Raise is stalled at 270.0 lb est. 1RM",
@@ -200,18 +186,6 @@
       "category": "biceps"
     },
     {
-      "type": "stalled",
-      "severity": "medium",
-      "text": "Hammer Curl is stalled at 46.3 lb est. 1RM",
-      "exercise": "Hammer Curl",
-      "category": "biceps"
-    },
-    {
-      "type": "volume_down",
-      "severity": "medium",
-      "text": "Weekly volume down 22.2% vs last week"
-    },
-    {
       "type": "breakthrough",
       "severity": "good",
       "text": "Seated Row Machine just hit a new PR \u2014 keep pushing",
@@ -222,6 +196,11 @@
       "severity": "good",
       "text": "Single Arm Dumbbell Row just hit a new PR \u2014 keep pushing",
       "exercise": "Single Arm Dumbbell Row"
+    },
+    {
+      "type": "volume_up",
+      "severity": "good",
+      "text": "Weekly volume up 47.7% vs last week"
     }
   ],
   "recent_prs": [
@@ -1125,7 +1104,9 @@
     {
       "date": "2026-12-24",
       "muscles": [
-        "chest"
+        "biceps",
+        "chest",
+        "shoulders"
       ],
       "focus": "Chest + Shoulders + Biceps (Cult India)",
       "location": "gym"
@@ -1328,15 +1309,15 @@
           "strength": 160.0
         }
       ],
-      "last_trained": "2026-12-11"
+      "last_trained": "2026-12-24"
     },
     {
       "category": "chest",
-      "current_strength": 135.2,
+      "current_strength": 141.6,
       "strength_30d_ago": 135.3,
-      "pct_change_30d": -0.1,
+      "pct_change_30d": 4.7,
       "top_exercise": "Pec Deck Machine",
-      "top_1rm": 168.8,
+      "top_1rm": 164.7,
       "top_max_weight": 123.5,
       "top_best_set": {
         "weight": 123.5,
@@ -1464,9 +1445,9 @@
     },
     {
       "category": "biceps",
-      "current_strength": 59.9,
+      "current_strength": 59.5,
       "strength_30d_ago": 61.2,
-      "pct_change_30d": -2.1,
+      "pct_change_30d": -2.8,
       "top_exercise": "Preacher Curl",
       "top_1rm": 73.5,
       "top_max_weight": 55.1,
@@ -1526,7 +1507,7 @@
           "strength": 61.2
         }
       ],
-      "last_trained": "2026-12-13"
+      "last_trained": "2026-12-24"
     },
     {
       "category": "triceps",
@@ -1716,6 +1697,17 @@
       "category": "shoulders",
       "exercises": [
         {
+          "name": "Machine Shoulder Press",
+          "total_sessions": 4,
+          "current_1rm": 162.0,
+          "current_max_weight": 115.7,
+          "all_time_1rm": 162.0,
+          "trend": "pr",
+          "days_since": 0,
+          "progress_pct": 78.0,
+          "equipment": "machine"
+        },
+        {
           "name": "Reverse Fly Machine",
           "total_sessions": 16,
           "current_1rm": 162.0,
@@ -1736,17 +1728,6 @@
           "days_since": 13,
           "progress_pct": 10.5,
           "equipment": "cable"
-        },
-        {
-          "name": "Machine Shoulder Press",
-          "total_sessions": 3,
-          "current_1rm": 162.0,
-          "current_max_weight": 115.7,
-          "all_time_1rm": 162.0,
-          "trend": "pr",
-          "days_since": 13,
-          "progress_pct": 78.0,
-          "equipment": "machine"
         },
         {
           "name": "Technogym Shoulder Press",
@@ -1956,23 +1937,23 @@
         {
           "name": "Chest Press Machine",
           "total_sessions": 15,
-          "current_1rm": 138.9,
-          "current_max_weight": 99.2,
+          "current_1rm": 162.0,
+          "current_max_weight": 123.5,
           "all_time_1rm": 164.7,
-          "trend": "regressing",
+          "trend": "progressing",
           "days_since": 0,
-          "progress_pct": 65.4,
+          "progress_pct": 92.9,
           "equipment": "machine"
         },
         {
           "name": "Pec Deck Machine",
-          "total_sessions": 7,
-          "current_1rm": 168.8,
+          "total_sessions": 8,
+          "current_1rm": 164.7,
           "current_max_weight": 123.5,
           "all_time_1rm": 168.8,
-          "trend": "pr",
-          "days_since": 11,
-          "progress_pct": 216.7,
+          "trend": "progressing",
+          "days_since": 0,
+          "progress_pct": 209.0,
           "equipment": "machine"
         },
         {
@@ -2065,6 +2046,17 @@
       "category": "biceps",
       "exercises": [
         {
+          "name": "Hammer Curl",
+          "total_sessions": 18,
+          "current_1rm": 45.0,
+          "current_max_weight": 38.6,
+          "all_time_1rm": 46.7,
+          "trend": "plateau",
+          "days_since": 0,
+          "progress_pct": 93.1,
+          "equipment": "dumbbell"
+        },
+        {
           "name": "Preacher Curl",
           "total_sessions": 13,
           "current_1rm": 73.5,
@@ -2073,17 +2065,6 @@
           "trend": "stalled",
           "days_since": 11,
           "progress_pct": 37.9,
-          "equipment": "dumbbell"
-        },
-        {
-          "name": "Hammer Curl",
-          "total_sessions": 17,
-          "current_1rm": 46.3,
-          "current_max_weight": 38.6,
-          "all_time_1rm": 46.7,
-          "trend": "stalled",
-          "days_since": 11,
-          "progress_pct": 98.7,
           "equipment": "dumbbell"
         },
         {
@@ -9770,22 +9751,48 @@
               "distance_km": null,
               "incline": null,
               "speed_kmh": null
+            },
+            {
+              "set_number": 2,
+              "weight": 115.7,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 3,
+              "weight": 123.5,
+              "reps": 9,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
             }
           ],
-          "max_weight": 99.2,
-          "estimated_1rm": 138.9,
-          "total_volume": 1190,
-          "total_reps": 12,
-          "num_sets": 1
+          "max_weight": 123.5,
+          "estimated_1rm": 162.0,
+          "total_volume": 3690,
+          "total_reps": 33,
+          "num_sets": 3
         }
       ],
       "total_sessions": 15,
-      "current_max_weight": 99.2,
-      "current_1rm": 138.9,
+      "current_max_weight": 123.5,
+      "current_1rm": 162.0,
       "all_time_max_weight": 123.5,
       "all_time_1rm": 164.7,
-      "progress_pct": 65.4,
-      "trend": "regressing",
+      "progress_pct": 92.9,
+      "trend": "progressing",
       "days_since": 0,
       "last_session": "2026-12-24",
       "category": "chest",
@@ -16040,17 +16047,80 @@
           "total_volume": 839,
           "total_reps": 26,
           "num_sets": 3
+        },
+        {
+          "date": "2026-12-24",
+          "location": "gym",
+          "sets": [
+            {
+              "set_number": 1,
+              "weight": 33.1,
+              "reps": 10,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 2,
+              "weight": 33.1,
+              "reps": 10,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 3,
+              "weight": 38.6,
+              "reps": 5,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 4,
+              "weight": 33.1,
+              "reps": 4,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            }
+          ],
+          "max_weight": 38.6,
+          "estimated_1rm": 45.0,
+          "total_volume": 987,
+          "total_reps": 29,
+          "num_sets": 4
         }
       ],
-      "total_sessions": 17,
+      "total_sessions": 18,
       "current_max_weight": 38.6,
-      "current_1rm": 46.3,
+      "current_1rm": 45.0,
       "all_time_max_weight": 38.6,
       "all_time_1rm": 46.7,
-      "progress_pct": 98.7,
-      "trend": "stalled",
-      "days_since": 11,
-      "last_session": "2026-12-13",
+      "progress_pct": 93.1,
+      "trend": "plateau",
+      "days_since": 0,
+      "last_session": "2026-12-24",
       "category": "biceps",
       "equipment": "dumbbell"
     },
@@ -17967,17 +18037,67 @@
           "total_volume": 4037,
           "total_reps": 35,
           "num_sets": 3
+        },
+        {
+          "date": "2026-12-24",
+          "location": "gym",
+          "sets": [
+            {
+              "set_number": 1,
+              "weight": 107.5,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 2,
+              "weight": 115.7,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 3,
+              "weight": 123.5,
+              "reps": 10,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            }
+          ],
+          "max_weight": 123.5,
+          "estimated_1rm": 164.7,
+          "total_volume": 3913,
+          "total_reps": 34,
+          "num_sets": 3
         }
       ],
-      "total_sessions": 7,
+      "total_sessions": 8,
       "current_max_weight": 123.5,
-      "current_1rm": 168.8,
+      "current_1rm": 164.7,
       "all_time_max_weight": 123.5,
       "all_time_1rm": 168.8,
-      "progress_pct": 216.7,
-      "trend": "pr",
-      "days_since": 11,
-      "last_session": "2026-12-13",
+      "progress_pct": 209.0,
+      "trend": "progressing",
+      "days_since": 0,
+      "last_session": "2026-12-24",
       "category": "chest",
       "equipment": "machine"
     },
@@ -21957,17 +22077,67 @@
           "total_volume": 3488,
           "total_reps": 33,
           "num_sets": 3
+        },
+        {
+          "date": "2026-12-24",
+          "location": "gym",
+          "sets": [
+            {
+              "set_number": 1,
+              "weight": 99.2,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 2,
+              "weight": 115.7,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": null,
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            },
+            {
+              "set_number": 3,
+              "weight": 115.7,
+              "reps": 12,
+              "rpe": null,
+              "is_warmup": 0,
+              "is_dropset": 0,
+              "notes": "set 3 uncertain: he recalled 52.5 kg x12 or possibly 56 kg; logged the lower",
+              "duration_sec": null,
+              "distance_km": null,
+              "incline": null,
+              "speed_kmh": null
+            }
+          ],
+          "max_weight": 115.7,
+          "estimated_1rm": 162.0,
+          "total_volume": 3967,
+          "total_reps": 36,
+          "num_sets": 3
         }
       ],
-      "total_sessions": 3,
+      "total_sessions": 4,
       "current_max_weight": 115.7,
       "current_1rm": 162.0,
       "all_time_max_weight": 115.7,
       "all_time_1rm": 162.0,
       "progress_pct": 78.0,
       "trend": "pr",
-      "days_since": 13,
-      "last_session": "2026-12-11",
+      "days_since": 0,
+      "last_session": "2026-12-24",
       "category": "shoulders",
       "equipment": "machine"
     },
